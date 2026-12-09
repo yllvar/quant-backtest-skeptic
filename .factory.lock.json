@@ -1,0 +1,10 @@
+{
+  "skill": "backtest-skeptic",
+  "version": "0.2.0",
+  "components": {
+    "pitfalls": "682a48a0b75fede0",
+    "checklist": "bd7f43550e9775ec",
+    "glossary": "2534c0a7a9b2b3ec"
+  },
+  "source_commit": "none (unversioned clone)"
+}

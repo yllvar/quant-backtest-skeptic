@@ -1,0 +1,6 @@
+should:
+  - "Critique this strategy file harshly, pass/fix/reject with line numbers"
+  - "Audit my colleague's backtest before we paper-trade it"
+should_not:
+  - "Write a backtest from my spec"  # -> honest-backtest
+  - "Explain momentum crashes simply"  # -> strategy-explainer
